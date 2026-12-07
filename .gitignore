@@ -1,0 +1,21 @@
+# Secrets — never commit
+backend/.env
+.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/reviews.db
+
+# Flutter
+app/.dart_tool/
+app/build/
+app/.flutter-plugins*
+app/**/Pods/
+app/**/.gradle/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
